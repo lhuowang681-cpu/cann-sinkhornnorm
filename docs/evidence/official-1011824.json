@@ -1,0 +1,355 @@
+{
+  "status": {
+    "submission_id": "6ae389db1dac5d235bc676aa",
+    "display_id": 1011824,
+    "status": "Pass",
+    "valid": true,
+    "official_score": null,
+    "official_score_available": false,
+    "returned_case_count": 15,
+    "case_status_counts": {
+      "Pass": 5,
+      "Hidden": 10
+    },
+    "cases_with_time": 5,
+    "cases_with_best_time": 5,
+    "cases": [
+      {
+        "testcase_id": "6ae2fdfb1dac5d235b4b62aa",
+        "status": "Pass",
+        "time": 373.11,
+        "best_time": 334.85,
+        "time_over_best": 1.1142601164700612
+      },
+      {
+        "testcase_id": "6ae2fdfb1dac5d235b4b62af",
+        "status": "Pass",
+        "time": 2.16,
+        "best_time": 1.45,
+        "time_over_best": 1.4896551724137932
+      },
+      {
+        "testcase_id": "6ae2fdfb1dac5d235b4b62b3",
+        "status": "Pass",
+        "time": 9.46,
+        "best_time": 8.14,
+        "time_over_best": 1.1621621621621623
+      },
+      {
+        "testcase_id": "6ae2fdfb1dac5d235b4b62b7",
+        "status": "Pass",
+        "time": 70.34,
+        "best_time": 40.94,
+        "time_over_best": 1.7181240840254033
+      },
+      {
+        "testcase_id": "6ae2fdfb1dac5d235b4b62bb",
+        "status": "Pass",
+        "time": 28.73,
+        "best_time": 28.73,
+        "time_over_best": 1.0
+      },
+      {
+        "testcase_id": "6ae2fdfb1dac5d235b4b62bf",
+        "status": "Hidden",
+        "time": null,
+        "best_time": null,
+        "time_over_best": null
+      },
+      {
+        "testcase_id": "6ae2fdfb1dac5d235b4b62c3",
+        "status": "Hidden",
+        "time": null,
+        "best_time": null,
+        "time_over_best": null
+      },
+      {
+        "testcase_id": "6ae2fdfb1dac5d235b4b62c7",
+        "status": "Hidden",
+        "time": null,
+        "best_time": null,
+        "time_over_best": null
+      },
+      {
+        "testcase_id": "6ae2fdfb1dac5d235b4b62cb",
+        "status": "Hidden",
+        "time": null,
+        "best_time": null,
+        "time_over_best": null
+      },
+      {
+        "testcase_id": "6ae2fdfb1dac5d235b4b62cf",
+        "status": "Hidden",
+        "time": null,
+        "best_time": null,
+        "time_over_best": null
+      },
+      {
+        "testcase_id": "6ae2fdfb1dac5d235b4b62d3",
+        "status": "Hidden",
+        "time": null,
+        "best_time": null,
+        "time_over_best": null
+      },
+      {
+        "testcase_id": "6ae2fdfb1dac5d235b4b62d7",
+        "status": "Hidden",
+        "time": null,
+        "best_time": null,
+        "time_over_best": null
+      },
+      {
+        "testcase_id": "6ae2fdfb1dac5d235b4b62db",
+        "status": "Hidden",
+        "time": null,
+        "best_time": null,
+        "time_over_best": null
+      },
+      {
+        "testcase_id": "6ae2fdfb1dac5d235b4b62df",
+        "status": "Hidden",
+        "time": null,
+        "best_time": null,
+        "time_over_best": null
+      },
+      {
+        "testcase_id": "6ae2fdfb1dac5d235b4b62e3",
+        "status": "Hidden",
+        "time": null,
+        "best_time": null,
+        "time_over_best": null
+      }
+    ]
+  },
+  "ranking": {
+    "submission_id": "6ae389db1dac5d235bc676aa",
+    "observed_at": "2026-10-29T18:02:07.929646+00:00",
+    "official_score": 57.05,
+    "rank": 2,
+    "matched_current_ranking": true,
+    "total_ranked": 32,
+    "public_references": [
+      {
+        "_id": "6ae2fdfb1dac5d235b4b62aa",
+        "ID": 24000,
+        "tbest": 334.85,
+        "baseline": null,
+        "type": "default",
+        "hidden": null
+      },
+      {
+        "_id": "6ae2fdfb1dac5d235b4b62af",
+        "ID": 24001,
+        "tbest": 1.45,
+        "baseline": null,
+        "type": "default",
+        "hidden": null
+      },
+      {
+        "_id": "6ae2fdfb1dac5d235b4b62b3",
+        "ID": 24002,
+        "tbest": 8.14,
+        "baseline": null,
+        "type": "default",
+        "hidden": null
+      },
+      {
+        "_id": "6ae2fdfb1dac5d235b4b62b7",
+        "ID": 24003,
+        "tbest": 40.94,
+        "baseline": null,
+        "type": "default",
+        "hidden": null
+      },
+      {
+        "_id": "6ae2fdfb1dac5d235b4b62bb",
+        "ID": 24004,
+        "tbest": 28.73,
+        "baseline": null,
+        "type": "default",
+        "hidden": null
+      },
+      {
+        "_id": "6ae2fdfb1dac5d235b4b62bf",
+        "ID": null,
+        "tbest": null,
+        "baseline": null,
+        "type": null,
+        "hidden": true
+      },
+      {
+        "_id": "6ae2fdfb1dac5d235b4b62c3",
+        "ID": null,
+        "tbest": null,
+        "baseline": null,
+        "type": null,
+        "hidden": true
+      },
+      {
+        "_id": "6ae2fdfb1dac5d235b4b62c7",
+        "ID": null,
+        "tbest": null,
+        "baseline": null,
+        "type": null,
+        "hidden": true
+      },
+      {
+        "_id": "6ae2fdfb1dac5d235b4b62cb",
+        "ID": null,
+        "tbest": null,
+        "baseline": null,
+        "type": null,
+        "hidden": true
+      },
+      {
+        "_id": "6ae2fdfb1dac5d235b4b62cf",
+        "ID": null,
+        "tbest": null,
+        "baseline": null,
+        "type": null,
+        "hidden": true
+      },
+      {
+        "_id": "6ae2fdfb1dac5d235b4b62d3",
+        "ID": null,
+        "tbest": null,
+        "baseline": null,
+        "type": null,
+        "hidden": true
+      },
+      {
+        "_id": "6ae2fdfb1dac5d235b4b62d7",
+        "ID": null,
+        "tbest": null,
+        "baseline": null,
+        "type": null,
+        "hidden": true
+      },
+      {
+        "_id": "6ae2fdfb1dac5d235b4b62db",
+        "ID": null,
+        "tbest": null,
+        "baseline": null,
+        "type": null,
+        "hidden": true
+      },
+      {
+        "_id": "6ae2fdfb1dac5d235b4b62df",
+        "ID": null,
+        "tbest": null,
+        "baseline": null,
+        "type": null,
+        "hidden": true
+      },
+      {
+        "_id": "6ae2fdfb1dac5d235b4b62e3",
+        "ID": null,
+        "tbest": null,
+        "baseline": null,
+        "type": null,
+        "hidden": true
+      }
+    ],
+    "status": "Pass",
+    "result": [
+      {
+        "testcase_id": "6ae2fdfb1dac5d235b4b62aa",
+        "time": 373.11,
+        "precision_ratio": 1,
+        "testcase_status": "Pass",
+        "score": 0
+      },
+      {
+        "testcase_id": "6ae2fdfb1dac5d235b4b62af",
+        "time": 2.16,
+        "precision_ratio": 1,
+        "testcase_status": "Pass",
+        "score": 0
+      },
+      {
+        "testcase_id": "6ae2fdfb1dac5d235b4b62b3",
+        "time": 9.46,
+        "precision_ratio": 1,
+        "testcase_status": "Pass",
+        "score": 0
+      },
+      {
+        "testcase_id": "6ae2fdfb1dac5d235b4b62b7",
+        "time": 70.34,
+        "precision_ratio": 1,
+        "testcase_status": "Pass",
+        "score": 0
+      },
+      {
+        "testcase_id": "6ae2fdfb1dac5d235b4b62bb",
+        "time": 28.73,
+        "precision_ratio": 1,
+        "testcase_status": "Pass",
+        "score": 0
+      },
+      {
+        "testcase_id": "6ae2fdfb1dac5d235b4b62bf",
+        "testcase_status": "Hidden",
+        "time": null,
+        "precision_ratio": null
+      },
+      {
+        "testcase_id": "6ae2fdfb1dac5d235b4b62c3",
+        "testcase_status": "Hidden",
+        "time": null,
+        "precision_ratio": null
+      },
+      {
+        "testcase_id": "6ae2fdfb1dac5d235b4b62c7",
+        "testcase_status": "Hidden",
+        "time": null,
+        "precision_ratio": null
+      },
+      {
+        "testcase_id": "6ae2fdfb1dac5d235b4b62cb",
+        "testcase_status": "Hidden",
+        "time": null,
+        "precision_ratio": null
+      },
+      {
+        "testcase_id": "6ae2fdfb1dac5d235b4b62cf",
+        "testcase_status": "Hidden",
+        "time": null,
+        "precision_ratio": null
+      },
+      {
+        "testcase_id": "6ae2fdfb1dac5d235b4b62d3",
+        "testcase_status": "Hidden",
+        "time": null,
+        "precision_ratio": null
+      },
+      {
+        "testcase_id": "6ae2fdfb1dac5d235b4b62d7",
+        "testcase_status": "Hidden",
+        "time": null,
+        "precision_ratio": null
+      },
+      {
+        "testcase_id": "6ae2fdfb1dac5d235b4b62db",
+        "testcase_status": "Hidden",
+        "time": null,
+        "precision_ratio": null
+      },
+      {
+        "testcase_id": "6ae2fdfb1dac5d235b4b62df",
+        "testcase_status": "Hidden",
+        "time": null,
+        "precision_ratio": null
+      },
+      {
+        "testcase_id": "6ae2fdfb1dac5d235b4b62e3",
+        "testcase_status": "Hidden",
+        "time": null,
+        "precision_ratio": null
+      }
+    ]
+  },
+  "observed_beijing": "2026-10-30T02:02:07.929646+08:00",
+  "source_sha256": "9e5e9720a1e0c6a36533e425064dc5f518a87f3dbc0681c2d14c7b94959b2f47",
+  "source": "src/platform-baseline/kernel.asc"
+}

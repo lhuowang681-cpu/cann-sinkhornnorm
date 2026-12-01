@@ -1,0 +1,12 @@
+{
+  "current": {
+    "original_sha256": "177029565243bd314087267367d02500f925e65867cc990c9a5c046615cb3db3",
+    "published_sha256": "6a3b445e057cebef4ea3910327ba26154ed73e3a8a9985f1e24ab85f6d30291a",
+    "change": "One team identity comment anonymized; executable statements unchanged."
+  },
+  "platform-baseline": {
+    "original_sha256": "9e5e9720a1e0c6a36533e425064dc5f518a87f3dbc0681c2d14c7b94959b2f47",
+    "published_sha256": "f19779dc17f8d1c74d16b23293fe8fea77b74ea6e3ed390613f994233da1c950",
+    "change": "One team identity comment anonymized; executable statements unchanged."
+  }
+}

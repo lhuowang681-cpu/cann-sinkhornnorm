@@ -1,0 +1,9 @@
+output/
+__pycache__/
+*.pyc
+.venv/
+.env
+.local/
+build/
+quick52.json
+
